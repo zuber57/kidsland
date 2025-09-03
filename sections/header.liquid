@@ -179,13 +179,39 @@
         </h1>
       {%- endif -%}
     {%- endif -%}
+    {%- if section.settings.show_custom_header_menu -%}
+      <nav class="custom-header-menu">
+          <ul class="custom-header-menu__list">
+            {%- for block in section.blocks -%}
+              {%- if block.type == 'menu_item' -%}
+                <li class="custom-header-menu__item">
+                  {%- if block.settings.link != blank -%}
+                    <a href="{{ block.settings.link }}" class="custom-header-menu__link{% if block.settings.bold %} custom-header-menu__link--bold{% endif %}">
+                      {{ block.settings.label }}
+                    </a>
+                  {%- else -%}
+                    <span class="custom-header-menu__text{% if block.settings.bold %} custom-header-menu__link--bold{% endif %}">
+                      {{ block.settings.label }}
+                    </span>
+                  {%- endif -%}
+                </li>
+              {%- endif -%}
+            {%- endfor -%}
+          </ul>
+        </nav>
+    {%- endif -%}
 
     {%- liquid
+      assign menu_class = ''
+      if section.settings.menu_position == 'bottom-center'
+        assign menu_class = 'menu--bottom'
+      endif
+
       if section.settings.menu != blank
         if section.settings.menu_type_desktop == 'dropdown'
-          render 'header-dropdown-menu'
+          render 'header-dropdown-menu', menu_class: menu_class
         elsif section.settings.menu_type_desktop != 'drawer'
-          render 'header-mega-menu'
+          render 'header-mega-menu' , menu_class: menu_class
         endif
       endif
     %}
@@ -247,8 +273,22 @@
           </localization-form>
         {%- endif -%}
       </div>
-      {% render 'header-search', input_id: 'Search-In-Modal' %}
-
+      {% comment %} {% render 'header-search', input_id: 'Search-In-Modal' %} {% endcomment %}
+      <form action="/search" method="get" class="custom-search-bar" role="search">
+        <input
+          type="search"
+          name="q"
+          placeholder="What are you looking for?"
+          class="custom-search-input"
+          value="{{ search.terms | escape }}"
+        >
+        <button type="submit" class="custom-search-button" aria-label="Search">
+          <svg class="custom-search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </button>
+      </form>
       {%- if shop.customer_accounts_enabled -%}
         <a
           href="{%- if customer -%}{{ routes.account_url }}{%- else -%}{{ routes.account_login_url }}{%- endif -%}"
@@ -278,6 +318,10 @@
         </a>
       {%- endif -%}
 
+      <a class="wishlist_icon header__icon " href="#">
+      <span class="svg-wrapper">{{ 'icon-wish.svg' | inline_asset_content }}</span>
+      </a> 
+
       {%- for block in section.blocks -%}
         {%- case block.type -%}
           {%- when '@app' -%}
@@ -302,6 +346,7 @@
         {%- endif -%}
       </a>
     </div>
+
   </header>
 </{{ header_tag }}>
 
@@ -470,7 +515,7 @@
 {
   "name": "t:sections.header.name",
   "class": "section-header",
-  "max_blocks": 3,
+  "max_blocks": 10,
   "settings": [
     {
       "type": "select",
@@ -541,6 +586,16 @@
     },
     {
       "type": "select",
+      "id": "menu_position",
+      "label": "Menu position",
+      "options": [
+        { "value": "default", "label": "Default" },
+        { "value": "bottom-center", "label": "Bottom center" }
+      ],
+      "default": "default"
+    },
+    {
+      "type": "select",
       "id": "sticky_header_type",
       "options": [
         {
@@ -562,6 +617,12 @@
       ],
       "default": "on-scroll-up",
       "label": "t:sections.header.settings.sticky_header_type.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_custom_header_menu",
+      "label": "Show custom header menu",
+      "default": true
     },
     {
       "type": "checkbox",
@@ -651,8 +712,31 @@
   ],
   "blocks": [
     {
+      "type": "menu_item",
+      "name": "Menu Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Link label",
+          "default": "Menu item"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link URL"
+        },
+        {
+          "type": "checkbox",
+          "id": "bold",
+          "label": "Bold text",
+          "default": false
+        }
+      ]
+    },
+    {
       "type": "@app"
     }
-  ]
+  ], 
 }
 {% endschema %}

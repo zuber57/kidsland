@@ -17,7 +17,7 @@
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
-            "text": "Welcome to our store",
+            "text": "FREE SHIPPING ON ORDERS OVER $49",
             "link": ""
           }
         }
@@ -28,7 +28,7 @@
       "settings": {
         "auto_rotate": false,
         "change_slides_speed": 5,
-        "color_scheme": "scheme-1",
+        "color_scheme": "scheme-4",
         "show_line_separator": true,
         "show_social": false,
         "enable_country_selector": false,
@@ -37,12 +37,54 @@
     },
     "header": {
       "type": "header",
+      "blocks": {
+        "menu_item_cG8Tji": {
+          "type": "menu_item",
+          "settings": {
+            "label": "brands",
+            "link": "",
+            "bold": false
+          }
+        },
+        "menu_item_amQCE9": {
+          "type": "menu_item",
+          "settings": {
+            "label": "Store Locator",
+            "link": "",
+            "bold": false
+          }
+        },
+        "menu_item_iEGXX4": {
+          "type": "menu_item",
+          "settings": {
+            "label": "Outlet",
+            "link": "",
+            "bold": false
+          }
+        },
+        "menu_item_iJUKTE": {
+          "type": "menu_item",
+          "settings": {
+            "label": "Sale",
+            "link": "",
+            "bold": true
+          }
+        }
+      },
+      "block_order": [
+        "menu_item_cG8Tji",
+        "menu_item_amQCE9",
+        "menu_item_iEGXX4",
+        "menu_item_iJUKTE"
+      ],
       "settings": {
-        "logo_position": "middle-left",
+        "logo_position": "middle-center",
         "mobile_logo_position": "center",
-        "menu": "main-menu",
+        "menu": "kidsland-menu",
         "menu_type_desktop": "dropdown",
+        "menu_position": "bottom-center",
         "sticky_header_type": "on-scroll-up",
+        "show_custom_header_menu": true,
         "show_line_separator": true,
         "color_scheme": "scheme-1",
         "menu_color_scheme": "scheme-1",
