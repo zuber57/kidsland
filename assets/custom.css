@@ -90,6 +90,9 @@
   text-transform: uppercase;
   color: var(--root-textcolor);
 }
+form.custom-search-bar.mobile {
+  display: none;
+}
 /* header css end */
 
 /* responsive css start */
@@ -100,6 +103,25 @@ nav.header__inline-menu.menu--bottom {
     display: flex;
     justify-content: center;
     margin-top: 37px;
+}
+}
+@media (max-width:990px){
+  .custom-header-menu {
+    text-align: start;
+    grid-column: 1/4;
+    justify-content: center;
+    display: flex;
+    margin-top:8px;
+}
+form.custom-search-bar.mobile {
+    display: flex;
+    grid-column: 1/4;
+    justify-content: center;
+    margin: 15px auto 8px;
+    width: 100%;
+}
+form.custom-search-bar.desktop {
+  display: none;
 }
 }
 /* responsive css end */

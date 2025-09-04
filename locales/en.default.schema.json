@@ -1107,8 +1107,17 @@
             "label": "Drawer"
           }
         },
+        "show_custom_header_menu": {
+          "label": "Show custom header menu"
+        },
         "show_line_separator": {
           "label": "Separator line"
+        },
+        "menu_item": {
+          "label": "Menu item"
+        },
+        "menu_item_link": {
+          "label": "Menu link"
         },
         "header__1": {
           "content": "Color"

@@ -200,7 +200,21 @@
           </ul>
         </nav>
     {%- endif -%}
-
+ <form action="/search" method="get" class="custom-search-bar mobile" role="search">
+        <input
+          type="search"
+          name="q"
+          placeholder="What are you looking for?"
+          class="custom-search-input"
+          value="{{ search.terms | escape }}"
+        >
+        <button type="submit" class="custom-search-button" aria-label="Search">
+          <svg class="custom-search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </button>
+      </form>
     {%- liquid
       assign menu_class = ''
       if section.settings.menu_position == 'bottom-center'
@@ -274,7 +288,7 @@
         {%- endif -%}
       </div>
       {% comment %} {% render 'header-search', input_id: 'Search-In-Modal' %} {% endcomment %}
-      <form action="/search" method="get" class="custom-search-bar" role="search">
+      <form action="/search" method="get" class="custom-search-bar desktop" role="search">
         <input
           type="search"
           name="q"
@@ -621,7 +635,7 @@
     {
       "type": "checkbox",
       "id": "show_custom_header_menu",
-      "label": "Show custom header menu",
+      "label": "t:sections.header.settings.show_custom_header_menu.label",
       "default": true
     },
     {
@@ -718,13 +732,12 @@
         {
           "type": "text",
           "id": "label",
-          "label": "Link label",
-          "default": "Menu item"
+          "label": "t:sections.header.settings.menu_item.label",
         },
         {
           "type": "url",
           "id": "link",
-          "label": "Link URL"
+          "label": "t:sections.header.settings.menu_item_link.label"
         },
         {
           "type": "checkbox",
