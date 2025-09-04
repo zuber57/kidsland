@@ -95,6 +95,26 @@ form.custom-search-bar.mobile {
 }
 /* header css end */
 
+/* top banner css start*/
+.banner__heading {
+  line-height: normal;
+}
+.banner__buttons .button {
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  padding-top:18px;
+  padding-bottom:18px;
+}
+.banner__text {
+  font-size: 24px;
+  color: rgb(var(--color-foreground));
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+/* top banner css end */
 /* responsive css start */
 @media (min-width:990px){
 nav.header__inline-menu.menu--bottom {
