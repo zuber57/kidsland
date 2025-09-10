@@ -106,8 +106,9 @@
     "badge_corner_radius": 40,
     "sale_badge_color_scheme": "scheme-4",
     "sold_out_badge_color_scheme": "scheme-3",
-    "brand_headline": "",
-    "brand_description": "<p></p>",
+    "brand_headline": "3700 Wilshire Blvd. STE 125 Los Angeles, CA 90010",
+    "brand_description": "",
+    "brand_number": "<p>(866) 462-7715</p>",
     "brand_image_width": 100,
     "social_facebook_link": "",
     "social_instagram_link": "",
@@ -178,7 +179,7 @@
       },
       "scheme-4": {
         "settings": {
-          "background": "#242424",
+          "background": "#333333",
           "background_gradient": "",
           "text": "#ffffff",
           "button": "#ffffff",

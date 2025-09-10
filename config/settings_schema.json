@@ -1284,6 +1284,11 @@
         "label": "t:settings_schema.brand_information.settings.brand_description.label"
       },
       {
+        "type": "richtext",
+        "id": "brand_number",
+        "label": "t:settings_schema.brand_information.settings.brand_number.label"
+      },
+      {
         "type": "image_picker",
         "id": "brand_image",
         "label": "t:settings_schema.brand_information.settings.brand_image.label"
