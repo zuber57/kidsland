@@ -2,11 +2,11 @@
 :root {
   --root-textcolor: #4E4E4E;
   --footer-textcolor: #D2D2D2;
-  --promotion-badge : #92160B;
+  --promotion-badge: #92160B;
 }
 /* Global Variables end */
 
-/* header css start */
+/* Header CSS start */
 .custom-header-menu {
   text-align: start;
 }
@@ -100,9 +100,9 @@
 form.custom-search-bar.mobile {
   display: none;
 }
-/* header css end */
+/* Header CSS end */
 
-/* top banner css start */
+/* Top Banner CSS start */
 .banner__heading {
   line-height: normal;
 }
@@ -123,49 +123,84 @@ form.custom-search-bar.mobile {
   font-weight: 400;
   line-height: 1.2;
 }
-/* top banner css end */
+/* Top Banner CSS end */
 
-/* collection css start */
+/* Collection CSS start */
 .collect__card .icon-wrap {
-  display:none
+  display: none;
 }
+
 .collect__card .card__heading a {
   color: #000;
   text-transform: uppercase;
   letter-spacing: 0.25px;
 }
+/* Collection CSS end */
 
-/* collection css end */
+/* Featured Product CSS start */
+.prd_title-Left {
+  text-align: left;
+}
 
-/* featured product css start */
-.prd_title-Left{
-  text-align:left
+.prd_title-Right {
+  text-align: right;
 }
-.prd_title-Right{
-  text-align:right
+
+.prd_title-Center {
+  text-align: center;
 }
-.prd_title-Center{
-  text-align:center
-}
+
 .prd_title {
   font-size: 18px;
   font-weight: 500;
-  line-height: 24px;
+  line-height: 1.33;
 }
 
 .badge-save {
   margin: 0 0 12px;
-  line-height: normal;
   color: var(--promotion-badge);
   font-size: 16px;
   font-weight: 700;
-  line-height: 24px;
+  line-height: 1.5;
 }
-/* featured product css end */
-/* footer css start */
+/* Featured Product CSS end */
+
+/* Image With Text Section CSS start */
+.image-with-text__text-item .image-with-text__content {
+  padding: 32px 48px;
+}
+
+.image-with-text__text p strong {
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.33;
+  display: block;
+  margin-top: 4px;
+  margin-bottom: 11px;
+  color: #000;
+}
+
+.image-with-text__text p {
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.image-with-text__heading.h1 {
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+/* Image With Text Section CSS end */
+
+/* Footer CSS start */
 .footer_mainwrapper {
   display: flex;
-  align-items: start;
+  align-items: flex-start;
   width: 100%;
   justify-content: space-between;
 }
@@ -237,7 +272,7 @@ form.custom-search-bar.mobile {
   font-style: normal;
   font-weight: 700;
   line-height: 1;
-  border: unset;
+  border: none;
   padding: 14.5px 20px;
   width: calc(42% - 4px);
 }
@@ -264,12 +299,20 @@ form.custom-search-bar.mobile {
 
 .revies_tab {
   position: relative;
+  border-radius: 8px 8px 0 0;
+  overflow: hidden;
+  height: 30px;
+  max-width: 166px;
+  width: 100%;
+  top: 7px;
 }
 
 .revies_tab img {
   position: absolute;
-  bottom: 0;
+  bottom: -25px;
   right: 0;
+  width: 100%;
+  display: block;
 }
 
 .footer_copytext {
@@ -280,30 +323,13 @@ form.custom-search-bar.mobile {
   line-height: 1.5;
   letter-spacing: 0.25px;
 }
-.revies_tab {
-  position: relative;
-  border-radius: 8px 8px 0px 0px;
-  overflow: hidden;
-  height: 30px;
-  max-width: 166px;
-  display: block;
-  width: 100%;
-  top: 7px;
-}
-.revies_tab img {
-  position: absolute;
-  bottom: -25px;
-  right: 0;
-  width: 100%;
-  display: block;
-}
-/* footer css end */
+/* Footer CSS end */
 
-/* responsive css start */
+/* Responsive CSS start */
 @media (min-width: 990px) {
   nav.header__inline-menu.menu--bottom {
     grid-row: 2;
-    grid-column: 1/4;
+    grid-column: 1 / 4;
     display: flex;
     justify-content: center;
     margin-top: 37px;
@@ -323,11 +349,11 @@ form.custom-search-bar.mobile {
     width: calc(32.3% - 56px);
     display: flex;
     flex-direction: column;
-    align-items: start;
+    align-items: flex-start;
   }
 
   .footer-block__newsletter {
-    text-align: start;
+    text-align: left;
   }
 
   footer .upper_footerblock .footer-block {
@@ -335,9 +361,6 @@ form.custom-search-bar.mobile {
   }
 
   .footer_mainwrapper {
-    display: flex;
-    align-items: start;
-    width: 100%;
     gap: 56px;
   }
 }
@@ -345,7 +368,7 @@ form.custom-search-bar.mobile {
 @media (max-width: 990px) {
   .custom-header-menu {
     text-align: start;
-    grid-column: 1/4;
+    grid-column: 1 / 4;
     justify-content: center;
     display: flex;
     margin-top: 8px;
@@ -353,7 +376,7 @@ form.custom-search-bar.mobile {
 
   form.custom-search-bar.mobile {
     display: flex;
-    grid-column: 1/4;
+    grid-column: 1 / 4;
     justify-content: center;
     margin: 15px auto 8px;
     width: 100%;
@@ -363,4 +386,4 @@ form.custom-search-bar.mobile {
     display: none;
   }
 }
-/* responsive css end */
+/* Responsive CSS end */

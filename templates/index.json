@@ -217,7 +217,7 @@
         "text_FpYq9h": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>Raise the wild, city adventure edition.<br/></strong>Traditional stroller steering, compact fold to create the ideal vehicle for getting around town.<br/><br/><strong><br/></strong></p>",
+            "text": "<p><strong>Raise the wild, city adventure edition.<br/></strong>Traditional stroller steering, compact fold to create the ideal vehicle for getting around town.</p>",
             "text_style": "body"
           }
         },
@@ -242,14 +242,102 @@
         "desktop_image_width": "medium",
         "layout": "text_first",
         "image_behavior": "none",
-        "content_layout": "overlap",
+        "content_layout": "no-overlap",
         "desktop_content_position": "middle",
         "desktop_content_alignment": "left",
         "mobile_content_alignment": "left",
         "section_color_scheme": "",
         "color_scheme": "scheme-5",
         "padding_top": 0,
-        "padding_bottom": 36
+        "padding_bottom": 100
+      }
+    },
+    "featured_collection_KcFafF": {
+      "type": "featured-collection",
+      "settings": {
+        "collection": "traveller",
+        "products_to_show": 8,
+        "title": "<strong>Travel Friendly Products for 2024</strong>",
+        "heading_size": "h1",
+        "show_price": false,
+        "align_ment": "Center",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-28f79173-391a-4ebe-a2fd-9dac8f828456",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    },
+    "new_arrivals_X8KaEm": {
+      "type": "new-arrivals",
+      "blocks": {
+        "image_block_dGUDRj": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/951456b1e82ee5d057be821af9f72dd321fccce5.png",
+            "label": "Product Title",
+            "link": ""
+          }
+        },
+        "image_block_tUhdV9": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/8ced0498dc1331ca2ffbafcfb20746def55db877.jpg",
+            "label": "Product Title",
+            "link": ""
+          }
+        },
+        "image_block_3TH8tQ": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/3f3cf53b0d53f7e5610009c7f4b93d3a9f25145e.jpg",
+            "label": "Product Title",
+            "link": ""
+          }
+        },
+        "image_block_DMzAPp": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/23cbba9aaa5cf8e340e2602f501f466df56dcc6b.jpg",
+            "label": "Product Title",
+            "link": ""
+          }
+        },
+        "image_block_LD9nGe": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/1e16ba6b621b264afe98fa108f458fa096f12e39.jpg",
+            "label": "Product Title",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_block_dGUDRj",
+        "image_block_tUhdV9",
+        "image_block_3TH8tQ",
+        "image_block_DMzAPp",
+        "image_block_LD9nGe"
+      ],
+      "name": "New Arrivals Grid",
+      "settings": {
+        "section_heading": "New Arrivals",
+        "padding_top": 40,
+        "padding_bottom": 40
       }
     }
   },
@@ -259,6 +347,8 @@
     "featured_collection",
     "custom_banner_cTGm7K",
     "featured_collection_jNtkyn",
-    "image_with_text_hnaVnB"
+    "image_with_text_hnaVnB",
+    "featured_collection_KcFafF",
+    "new_arrivals_X8KaEm"
   ]
 }
