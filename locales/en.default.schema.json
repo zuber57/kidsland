@@ -371,7 +371,10 @@
         },
         "spacing_grid_vertical": {
           "label": "Vertical space"
-        }
+        },
+        "product_spacing_grid_horizontal": {
+          "label": "Product column space"
+        },
       }
     }
   },
@@ -423,6 +426,18 @@
           "label": "Extra extra large"
         }
       },
+       "text_alignment":{
+        "label":"Text alignment",
+         "options__1": {
+          "label": "Left"
+        },
+        "options__2": {
+          "label": "Right"
+        },
+        "options__3": {
+          "label": "Center"
+        },
+       },
       "image_shape": {
         "options__1": {
           "label": "Default"
@@ -751,6 +766,9 @@
         },
         "show_description": {
           "label": "Show collection description from admin"
+        },
+         "show_price": {
+          "label": "Show product price"
         },
         "description_style": {
           "label": "Description style",

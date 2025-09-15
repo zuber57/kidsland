@@ -2,6 +2,7 @@
 :root {
   --root-textcolor: #4E4E4E;
   --footer-textcolor: #D2D2D2;
+  --promotion-badge : #92160B;
 }
 /* Global Variables end */
 
@@ -135,6 +136,32 @@ form.custom-search-bar.mobile {
 }
 
 /* collection css end */
+
+/* featured product css start */
+.prd_title-Left{
+  text-align:left
+}
+.prd_title-Right{
+  text-align:right
+}
+.prd_title-Center{
+  text-align:center
+}
+.prd_title {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.badge-save {
+  margin: 0 0 12px;
+  line-height: normal;
+  color: var(--promotion-badge);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+}
+/* featured product css end */
 /* footer css start */
 .footer_mainwrapper {
   display: flex;
