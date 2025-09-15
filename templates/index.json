@@ -59,6 +59,7 @@
     },
     "featured_collection": {
       "type": "featured-collection",
+      "disabled": true,
       "settings": {
         "collection": "all",
         "products_to_show": 8,
@@ -84,10 +85,87 @@
         "padding_top": 44,
         "padding_bottom": 36
       }
+    },
+    "collection_list_rwjKUL": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_bmgjiQ": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "baby-strollers"
+          }
+        },
+        "featured_collection_ykzE9g": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "baby-high-chairs"
+          }
+        },
+        "featured_collection_8bVqhN": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "baby-walkers-bouncers"
+          }
+        },
+        "featured_collection_M6WK9C": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "infant-car-seats"
+          }
+        },
+        "featured_collection_LLcG8f": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "baby-carriers"
+          }
+        },
+        "featured_collection_VMbhV9": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "travel-cribs-playards"
+          }
+        },
+        "featured_collection_bjLMm8": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "convertible-car-seats"
+          }
+        },
+        "featured_collection_GPaTDz": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "lightweight-strollers"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_bmgjiQ",
+        "featured_collection_ykzE9g",
+        "featured_collection_8bVqhN",
+        "featured_collection_M6WK9C",
+        "featured_collection_LLcG8f",
+        "featured_collection_VMbhV9",
+        "featured_collection_bjLMm8",
+        "featured_collection_GPaTDz"
+      ],
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "color_scheme": "scheme-28f79173-391a-4ebe-a2fd-9dac8f828456",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
     }
   },
   "order": [
     "image_banner",
-    "featured_collection"
+    "featured_collection",
+    "collection_list_rwjKUL"
   ]
 }

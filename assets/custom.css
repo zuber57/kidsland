@@ -124,6 +124,17 @@ form.custom-search-bar.mobile {
 }
 /* top banner css end */
 
+/* collection css start */
+.collect__card .icon-wrap {
+  display:none
+}
+.collect__card .card__heading a {
+  color: #000;
+  text-transform: uppercase;
+  letter-spacing: 0.25px;
+}
+
+/* collection css end */
 /* footer css start */
 .footer_mainwrapper {
   display: flex;
@@ -241,6 +252,23 @@ form.custom-search-bar.mobile {
   font-weight: 700;
   line-height: 1.5;
   letter-spacing: 0.25px;
+}
+.revies_tab {
+  position: relative;
+  border-radius: 8px 8px 0px 0px;
+  overflow: hidden;
+  height: 30px;
+  max-width: 166px;
+  display: block;
+  width: 100%;
+  top: 7px;
+}
+.revies_tab img {
+  position: absolute;
+  bottom: -25px;
+  right: 0;
+  width: 100%;
+  display: block;
 }
 /* footer css end */
 
