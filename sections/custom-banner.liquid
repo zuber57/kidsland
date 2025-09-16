@@ -1,10 +1,9 @@
 {% comment %}
-  Custom Banner Section with Full/Page Width, Padding, and Image Uploads
+  Custom Banner Section with Full/Page Width, Padding, Images, Optional Content and Positioning
 {% endcomment %}
 
-<section class="custom-banner-section
-  {% if section.settings.full_width %} full-width {% else %} page-width {% endif %}
-  "
+<section
+  class="custom-banner-section {% if section.settings.full_width %} full-width {% else %} page-width {% endif %}"
   style="padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px;"
 >
   {% if section.settings.desktop_image != blank %}
@@ -13,7 +12,6 @@
       alt="{{ section.settings.desktop_image.alt | escape }}"
       class="custom-banner-image desktop-only"
       loading="lazy"
-      width="100%"
     >
   {% endif %}
 
@@ -23,13 +21,31 @@
       alt="{{ section.settings.mobile_image.alt | escape }}"
       class="custom-banner-image mobile-only"
       loading="lazy"
-      width="100%"
     >
+  {% endif %}
+
+  {% if section.settings.show_content %}
+    <div class="banner-content position-{{ section.settings.content_position }}">
+      {% if section.settings.title != blank %}
+        <h2 class="banner-title">{{ section.settings.title }}</h2>
+      {% endif %}
+
+      {% if section.settings.subtext != blank %}
+        <p class="banner-subtext">{{ section.settings.subtext }}</p>
+      {% endif %}
+
+      {% if section.settings.button_text != blank %}
+        <a href="{{ section.settings.button_link | default: '#' }}" class="banner-button">
+          {{ section.settings.button_text }}
+        </a>
+      {% endif %}
+    </div>
   {% endif %}
 </section>
 
 <style>
   .custom-banner-section {
+    position: relative;
     text-align: center;
   }
 
@@ -54,6 +70,107 @@
     .mobile-only {
       display: block;
     }
+  }
+
+  .banner-content {
+    position: absolute;
+    color: white;
+    padding: 20px;
+    max-width: 80%;
+    width: 100%;
+  }
+
+  .banner-title {
+    margin-bottom: 10px;
+    color: var(--gradient-background);
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-transform: uppercase;
+    margin-top:0
+}
+
+  .banner-subtext {
+    font-size: 28px;
+    color: var(--gradient-background);
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin:0 0 32px
+  }
+
+  .banner-button {
+    display: inline-block;
+    background-color: var(--gradient-background);
+    color: #000;
+    padding: 0px 40px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size:16px;
+    line-height:52px;
+    border-radius:100px
+   
+  }
+
+  /* Content positioning */
+  .position-top-left {
+    top: 20px;
+    left: 20px;
+    text-align: left;
+  }
+
+  .position-top-center {
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+  }
+
+  .position-top-right {
+    top: 20px;
+    right: 20px;
+    text-align: right;
+  }
+
+  .position-center-left {
+    top: 45%;
+    left: 80px;
+    transform: translateY(-50%);
+    text-align: left;
+  }
+
+  .position-center-center {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+  }
+
+  .position-center-right {
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+    text-align: right;
+  }
+
+  .position-bottom-left {
+    bottom: 20px;
+    left: 20px;
+    text-align: left;
+  }
+
+  .position-bottom-center {
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+  }
+
+  .position-bottom-right {
+    bottom: 20px;
+    right: 20px;
+    text-align: right;
   }
 </style>
 
@@ -96,6 +213,52 @@
       "type": "image_picker",
       "id": "mobile_image",
       "label": "Mobile banner image"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_content",
+      "label": "Show banner content",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Banner title",
+      "default": "Welcome to Our Store"
+    },
+    {
+      "type": "text",
+      "id": "subtext",
+      "label": "Banner subtext",
+      "default": "Discover our latest collections and offers"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button text",
+      "default": "Shop Now"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+    {
+      "type": "select",
+      "id": "content_position",
+      "label": "Content Position",
+      "default": "center-center",
+      "options": [
+        { "value": "top-left", "label": "Top Left" },
+        { "value": "top-center", "label": "Top Center" },
+        { "value": "top-right", "label": "Top Right" },
+        { "value": "center-left", "label": "Center Left" },
+        { "value": "center-center", "label": "Center Center" },
+        { "value": "center-right", "label": "Center Right" },
+        { "value": "bottom-left", "label": "Bottom Left" },
+        { "value": "bottom-center", "label": "Bottom Center" },
+        { "value": "bottom-right", "label": "Bottom Right" }
+      ]
     }
   ],
   "presets": [

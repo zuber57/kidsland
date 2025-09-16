@@ -1,8 +1,8 @@
 {% schema %}
 {
-  "name": "New Arrivals Grid",
+  "name": "New Arrivals Grid Custom",
   "tag": "section",
-  "class": "section new-arrivals-section",
+  "class": "section main_newarrival",
   "settings": [
     {
       "type": "text",
@@ -42,12 +42,12 @@
         {
           "type": "text",
           "id": "label",
-          "label": "Label (i18n key)"
+          "label": "Label (Text under image)"
         },
         {
           "type": "url",
           "id": "link",
-          "label": "Link"
+          "label": "Link (Optional)"
         }
       ]
     }
@@ -55,7 +55,7 @@
   "max_blocks": 5,
   "presets": [
     {
-      "name": "New Arrivals Grid",
+      "name": "New Arrivals Grid Custom",
       "category": "Custom"
     }
   ]
@@ -63,106 +63,162 @@
 {% endschema %}
 
 {% style %}
-.new-arrivals-section {
-  padding-top: {{ section.settings.padding_top | default: 40 }}px;
-  padding-bottom: {{ section.settings.padding_bottom | default: 40 }}px;
+.main_newarrival {
+  padding-top: {{ section.settings.padding_top }}px;
+  padding-bottom: {{ section.settings.padding_bottom }}px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  justify-content: space-between;
+}
+.custom_newarrival{
+  margin-top:0;
 }
 
-.new-arrivals__title {
-  text-align: center;
-  font-size: 2rem;
-  font-weight: 600;
-  margin-bottom: 2rem;
+.left-column {
+  display: flex;
+  gap: 24px;
 }
 
-.new-arrivals__grid {
-  display: grid;
-  grid-template-areas:
-    "big big small1 small2"
-    "med1 med1 med2 med2";
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
+.small-images {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 
-.new-arrivals__item {
+.right-column {
+  display: flex;
+  gap: 24px;
+  max-height:382px
+}
+
+/* Image Wrappers */
+.big-image a,
+.small-images a,
+.right-column a {
+  display: block;
+  height: 100%;
   position: relative;
   overflow: hidden;
 }
 
-.new-arrivals__item img {
+.big-image img,
+.small-images a img,
+.right-column a img {
   width: 100%;
-  height: auto;
-  display: block;
+  height: 100%;
   object-fit: cover;
+  display: block;
 }
 
+/* Labels */
 .new-arrivals__label {
   position: absolute;
   bottom: 0;
   left: 0;
   right: 0;
-  background: rgba(0, 0, 0, 0.6);
+  background: rgba(51, 51, 51, 0.90);
   color: #fff;
-  padding: 8px 12px;
+  padding: 15.5px 12px;
   font-size: 14px;
   font-weight: 500;
-}
-
-/* Specific areas */
-.new-arrivals__item--0 {
-  grid-area: big;
-}
-.new-arrivals__item--1 {
-  grid-area: small1;
-}
-.new-arrivals__item--2 {
-  grid-area: small2;
-}
-.new-arrivals__item--3 {
-  grid-area: med1;
-}
-.new-arrivals__item--4 {
-  grid-area: med2;
+  text-align: start;
+  line-height: normal;
 }
 
 /* Responsive */
 @media (max-width: 989px) {
-  .new-arrivals__grid {
-    grid-template-areas: none;
-    grid-template-columns: repeat(2, 1fr);
+  .main_newarrival {
+    flex-direction: column;
   }
 
-  .new-arrivals__item {
-    grid-area: unset !important;
+  .left-column,
+  .right-column,
+  .small-images {
+    flex-direction: column;
+    width: 100%;
   }
-}
 
-@media (max-width: 640px) {
-  .new-arrivals__grid {
-    grid-template-columns: 1fr;
+  .big-image,
+  .small-images,
+  .right-column > div {
+    width: 100%;
   }
+
+  .small-images {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+
+  .right-column {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
 }
 {% endstyle %}
 
+
 <div class="page-width">
   {% if section.settings.section_heading != blank %}
-    <h2 class="new-arrivals__title">{{ section.settings.section_heading }}</h2>
+    <h2 class="title inline-richtext prd_title-Center h1 custom_newarrival "> <strong>{{ section.settings.section_heading }}</strong></h2>
   {% endif %}
 
-  <div class="new-arrivals__grid">
-    {% for block in section.blocks %}
-      {% if block.settings.image %}
-        <div class="new-arrivals__item new-arrivals__item--{{ forloop.index0 }}" {{ block.shopify_attributes }}>
-          <a href="{{ block.settings.link | default: '#' }}">
-            <img
-              src="{{ block.settings.image | image_url: width: 800 }}"
-              alt="{{ block.settings.label | escape }}"
-              loading="lazy"
-            >
-            <div class="new-arrivals__label">{{ block.settings.label  }}</div>
+  {% assign b0 = section.blocks[0] %}
+  {% assign b1 = section.blocks[1] %}
+  {% assign b2 = section.blocks[2] %}
+  {% assign b3 = section.blocks[3] %}
+  {% assign b4 = section.blocks[4] %}
+
+  <div class="main_newarrival">
+    <div class="left-column">
+      {% if b0 %}
+        <div class="big-image" {{ b0.shopify_attributes }}>
+          <a href="{{ b0.settings.link | default: '#' }}">
+            <img src="{{ b0.settings.image | image_url: width: 746 }}" alt="{{ b0.settings.label }}">
+            <div class="new-arrivals__label">{{ b0.settings.label }}</div>
           </a>
         </div>
       {% endif %}
-    {% endfor %}
+
+      <div class="small-images">
+        {% if b1 %}
+          <div class="small_imag1" {{ b1.shopify_attributes }}>
+            <a href="{{ b1.settings.link | default: '#' }}">
+              <img src="{{ b1.settings.image | image_url: width: 526 }}" alt="{{ b1.settings.label }}">
+              <div class="new-arrivals__label">{{ b1.settings.label }}</div>
+            </a>
+          </div>
+        {% endif %}
+        {% if b2 %}
+          <div class="small_imag2" {{ b2.shopify_attributes }}>
+            <a href="{{ b2.settings.link | default: '#' }}">
+              <img src="{{ b2.settings.image | image_url: width: 526 }}" alt="{{ b2.settings.label }}">
+              <div class="new-arrivals__label">{{ b2.settings.label }}</div>
+            </a>
+          </div>
+        {% endif %}
+      </div>
+    </div>
+
+    <div class="right-column">
+      {% if b3 %}
+        <div class="right_imag1" {{ b3.shopify_attributes }}>
+          <a href="{{ b3.settings.link | default: '#' }}">
+            <img src="{{ b3.settings.image | image_url: width: 746 }}" alt="{{ b3.settings.label }}">
+            <div class="new-arrivals__label">{{ b3.settings.label }}</div>
+          </a>
+        </div>
+      {% endif %}
+      {% if b4 %}
+        <div class="right_imag2" {{ b4.shopify_attributes }}>
+          <a href="{{ b4.settings.link | default: '#' }}">
+            <img src="{{ b4.settings.image | image_url: width: 526 }}" alt="{{ b4.settings.label }}">
+            <div class="new-arrivals__label">{{ b4.settings.label }}</div>
+          </a>
+        </div>
+      {% endif %}
+    </div>
   </div>
 </div>

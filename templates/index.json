@@ -44,6 +44,7 @@
         "button"
       ],
       "settings": {
+        "container_width": false,
         "image": "shopify://shop_images/Banner_2.png",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
@@ -171,7 +172,13 @@
         "padding_top": 0,
         "padding_bottom": 100,
         "desktop_image": "shopify://shop_images/Link_image_4.png",
-        "mobile_image": "shopify://shop_images/Link_image_4.png"
+        "mobile_image": "shopify://shop_images/Link_image_4.png",
+        "show_content": false,
+        "title": "Welcome to Our Store",
+        "subtext": "Discover our latest collections and offers",
+        "button_text": "Shop Now",
+        "button_link": "",
+        "content_position": "center-center"
       }
     },
     "featured_collection_jNtkyn": {
@@ -282,62 +289,160 @@
         "padding_bottom": 100
       }
     },
-    "new_arrivals_X8KaEm": {
+    "new_arrivals_YTRM7r": {
       "type": "new-arrivals",
       "blocks": {
-        "image_block_dGUDRj": {
+        "image_block_bNkMeN": {
           "type": "image_block",
           "settings": {
             "image": "shopify://shop_images/951456b1e82ee5d057be821af9f72dd321fccce5.png",
-            "label": "Product Title",
-            "link": ""
+            "label": "Cybex EOS Stroller with Aton G Infant Car Seat",
+            "link": "shopify://collections"
           }
         },
-        "image_block_tUhdV9": {
+        "image_block_qCEQwC": {
           "type": "image_block",
           "settings": {
             "image": "shopify://shop_images/8ced0498dc1331ca2ffbafcfb20746def55db877.jpg",
-            "label": "Product Title",
+            "label": "UPPAbaby Mira Bouncer",
             "link": ""
           }
         },
-        "image_block_3TH8tQ": {
+        "image_block_JaVQQ6": {
           "type": "image_block",
           "settings": {
             "image": "shopify://shop_images/3f3cf53b0d53f7e5610009c7f4b93d3a9f25145e.jpg",
-            "label": "Product Title",
+            "label": "UPPAbaby Mira Bouncer",
             "link": ""
           }
         },
-        "image_block_DMzAPp": {
+        "image_block_3aDtb3": {
           "type": "image_block",
           "settings": {
             "image": "shopify://shop_images/23cbba9aaa5cf8e340e2602f501f466df56dcc6b.jpg",
-            "label": "Product Title",
+            "label": "Snuz SnuzPod4 Newborn Bassinet",
             "link": ""
           }
         },
-        "image_block_LD9nGe": {
+        "image_block_pJYHNJ": {
           "type": "image_block",
           "settings": {
             "image": "shopify://shop_images/1e16ba6b621b264afe98fa108f458fa096f12e39.jpg",
-            "label": "Product Title",
+            "label": "UPPAbaby Mira Bouncer",
             "link": ""
           }
         }
       },
       "block_order": [
-        "image_block_dGUDRj",
-        "image_block_tUhdV9",
-        "image_block_3TH8tQ",
-        "image_block_DMzAPp",
-        "image_block_LD9nGe"
+        "image_block_bNkMeN",
+        "image_block_qCEQwC",
+        "image_block_JaVQQ6",
+        "image_block_3aDtb3",
+        "image_block_pJYHNJ"
       ],
-      "name": "New Arrivals Grid",
+      "name": "New Arrivals Grid Custom",
       "settings": {
         "section_heading": "New Arrivals",
-        "padding_top": 40,
+        "padding_top": 0,
         "padding_bottom": 40
+      }
+    },
+    "image_banner_Fb4p9f": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_tUJdQx": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Don’t miss the warehouse sale</strong>",
+            "heading_size": "h1"
+          }
+        },
+        "text_RcGWny": {
+          "type": "text",
+          "settings": {
+            "text": "Great deals on baby essentials only at kidsland.",
+            "text_style": "body"
+          }
+        },
+        "buttons_EjmRib": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Shop Now",
+            "button_link_1": "shopify://collections",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_tUJdQx",
+        "text_RcGWny",
+        "buttons_EjmRib"
+      ],
+      "disabled": true,
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "container_width": true,
+        "image": "shopify://shop_images/Rectangle_42.png",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-left",
+        "desktop_content_alignment": "left",
+        "show_text_box": false,
+        "color_scheme": "scheme-4",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "custom_banner_Lawk8K": {
+      "type": "custom-banner",
+      "name": "Custom Banner",
+      "settings": {
+        "full_width": false,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "desktop_image": "shopify://shop_images/Rectangle_42.png",
+        "mobile_image": "shopify://shop_images/Rectangle_42.png",
+        "show_content": true,
+        "title": "Don’t miss the warehouse sale",
+        "subtext": "Great deals on baby essentials only at kidsland.",
+        "button_text": "Shop Now",
+        "button_link": "",
+        "content_position": "center-left"
+      }
+    },
+    "featured_collection_zjkFpy": {
+      "type": "featured-collection",
+      "settings": {
+        "collection": "traveller",
+        "products_to_show": 8,
+        "title": "<strong>Travel Friendly Products for 2024</strong>",
+        "heading_size": "h1",
+        "show_price": false,
+        "align_ment": "Center",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-2",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 100
       }
     }
   },
@@ -349,6 +454,9 @@
     "featured_collection_jNtkyn",
     "image_with_text_hnaVnB",
     "featured_collection_KcFafF",
-    "new_arrivals_X8KaEm"
+    "new_arrivals_YTRM7r",
+    "image_banner_Fb4p9f",
+    "custom_banner_Lawk8K",
+    "featured_collection_zjkFpy"
   ]
 }

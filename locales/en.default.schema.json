@@ -1260,6 +1260,9 @@
         "show_text_box": {
           "label": "Container"
         },
+        "container_width": {
+          "label": "Container Width"
+        },
         "desktop_content_alignment": {
           "options__1": {
             "label": "Left"
