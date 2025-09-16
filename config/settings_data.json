@@ -149,7 +149,7 @@
         "settings": {
           "background": "#ffffff",
           "background_gradient": "",
-          "text": "#4e4e4e",
+          "text": "#000000",
           "button": "#121212",
           "button_label": "#ffffff",
           "secondary_button_label": "#121212",
@@ -209,6 +209,17 @@
           "button_label": "#ffffff",
           "secondary_button_label": "#000000",
           "shadow": "#000000"
+        }
+      },
+      "scheme-ce413963-ceae-4fe3-a678-3f002be32761": {
+        "settings": {
+          "background": "#ffffff",
+          "background_gradient": "",
+          "text": "#000000",
+          "button": "#121212",
+          "button_label": "#ffffff",
+          "secondary_button_label": "#000000",
+          "shadow": "#121212"
         }
       }
     }

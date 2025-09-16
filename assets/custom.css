@@ -196,6 +196,21 @@ form.custom-search-bar.mobile {
   text-transform: uppercase;
 }
 /* Image With Text Section CSS end */
+/* about section css start */
+.custom_richtext {
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.custom_richtext+.rich-text__buttons .button {
+  min-width: unset;
+  width: fit-content;
+  flex-grow: unset;
+  line-height: 52px;
+}
+
+
+/* about section css end */
 
 /* Footer CSS start */
 .footer_mainwrapper {
@@ -213,6 +228,7 @@ form.custom-search-bar.mobile {
   font-weight: 400;
   line-height: 1.71;
   text-decoration: none;
+  letter-spacing:0;
 }
 
 .brand_nubmer p {
@@ -343,6 +359,8 @@ form.custom-search-bar.mobile {
     column-gap: 56px;
     row-gap: 20px;
     width: calc(72% - 56px);
+    display: grid;
+    grid-template-columns: 123px 215px 80px 135px 102px;
   }
 
   .footer__brand-group {
@@ -357,7 +375,7 @@ form.custom-search-bar.mobile {
   }
 
   footer .upper_footerblock .footer-block {
-    width: calc((100% - 224px) / 5);
+    width: 100%;
   }
 
   .footer_mainwrapper {
