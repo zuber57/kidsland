@@ -418,9 +418,9 @@
     "featured_collection_zjkFpy": {
       "type": "featured-collection",
       "settings": {
-        "collection": "traveller",
+        "collection": "shop-by-brand",
         "products_to_show": 8,
-        "title": "<strong>Travel Friendly Products for 2024</strong>",
+        "title": "<strong>Shop Top Brands</strong>",
         "heading_size": "h1",
         "show_price": false,
         "align_ment": "Center",
@@ -444,6 +444,64 @@
         "padding_top": 100,
         "padding_bottom": 100
       }
+    },
+    "custom_collage_3BNGWG": {
+      "type": "custom-collage",
+      "blocks": {
+        "image_block_aFtCGL": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/Link_image_4_6130c522-182e-4fc4-bbd7-da0e56dc1ea1.png",
+            "label": "Cybex Melios 3 Carbon Fiber",
+            "link": ""
+          }
+        },
+        "image_block_wJa3dM": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/Link_image_5_98e61460-150e-45a3-9942-1f3036e9eb83.png",
+            "label": "Cybex Cloud G Lux Car Seat",
+            "link": ""
+          }
+        },
+        "image_block_xNx8pF": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/Link_image_6_9bda50f6-2690-4832-9bb8-322144b8d44a.png",
+            "label": "Cybex Gazelle S 2 Stroller",
+            "link": ""
+          }
+        },
+        "image_block_mcFqUw": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/Link_image_11_5d9d416e-e858-492a-8686-8a82a0974365.png",
+            "label": "Cybex Aton G Swivel Infant Car Seat",
+            "link": ""
+          }
+        },
+        "image_block_WKB4cK": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/Link_image_8_876fbffc-f036-4bf9-9e26-0d9863d634ed.png",
+            "label": "Cybex Balios Lux 2 Stroller",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_block_aFtCGL",
+        "image_block_wJa3dM",
+        "image_block_xNx8pF",
+        "image_block_mcFqUw",
+        "image_block_WKB4cK"
+      ],
+      "name": "collage Grid",
+      "settings": {
+        "section_heading": "All New from Cybex",
+        "padding_top": 100,
+        "padding_bottom": 40
+      }
     }
   },
   "order": [
@@ -457,6 +515,7 @@
     "new_arrivals_YTRM7r",
     "image_banner_Fb4p9f",
     "custom_banner_Lawk8K",
-    "featured_collection_zjkFpy"
+    "featured_collection_zjkFpy",
+    "custom_collage_3BNGWG"
   ]
 }
