@@ -621,6 +621,64 @@
         "padding_top": 40,
         "padding_bottom": 32
       }
+    },
+    "community_collage_MLfxjd": {
+      "type": "community-collage",
+      "name": "Community Gallery",
+      "settings": {
+        "heading": "Get inspired by our community",
+        "image_1": "shopify://shop_images/Rectangle_37.png",
+        "image_2": "shopify://shop_images/Rectangle_38.png",
+        "image_3": "shopify://shop_images/Rectangle_39.png",
+        "button_link": "https://www.instagram.com/kidsland/",
+        "button_text": "Explore More @kidslandusa",
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "benefits_row_E7KRBR": {
+      "type": "benefits-row",
+      "blocks": {
+        "benefit_tae3Rt": {
+          "type": "benefit",
+          "settings": {
+            "image": "shopify://shop_images/Group_27.png",
+            "link": ""
+          }
+        },
+        "benefit_z4m7HU": {
+          "type": "benefit",
+          "settings": {
+            "image": "shopify://shop_images/Group_28.png",
+            "link": ""
+          }
+        },
+        "benefit_bLzLTK": {
+          "type": "benefit",
+          "settings": {
+            "image": "shopify://shop_images/Group_29.png",
+            "link": ""
+          }
+        },
+        "benefit_6pttDG": {
+          "type": "benefit",
+          "settings": {
+            "image": "shopify://shop_images/Group_30.png",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "benefit_tae3Rt",
+        "benefit_z4m7HU",
+        "benefit_bLzLTK",
+        "benefit_6pttDG"
+      ],
+      "name": "Benefits Row",
+      "settings": {
+        "padding_top": 52,
+        "padding_bottom": 40
+      }
     }
   },
   "order": [
@@ -639,6 +697,8 @@
     "rich_text_ab79xV",
     "custom_banner_hYTqzg",
     "rich_text_QprNUq",
-    "rich_text_jMipWc"
+    "rich_text_jMipWc",
+    "community_collage_MLfxjd",
+    "benefits_row_E7KRBR"
   ]
 }
